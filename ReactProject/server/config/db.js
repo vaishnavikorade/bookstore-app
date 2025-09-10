@@ -4,7 +4,7 @@ const mysql = require('mysql2/promise');
 const pool = mysql.createPool({
   host:'localhost',
   user:'root',
-  password:'vaishnavi@123',
+  password:'Sandesh@123',
   database:'bookstoredb',
   waitForConnections: true,
   connectionLimit: 10,

@@ -109,10 +109,9 @@ exports.getLoggedInUser = async (req, res) => {
     if (!user) {
       return res.status(404).json({ msg: 'User not found' });
     }
-
-    const role =(user.role||'user').toLowerCase();
+    console.log("User from DB:", user);
     
-    res.json({ id: user.id, username: user.username, email: user.email, role: user.role.toLowerCase });
+    res.json({ id: user.id, username: user.username, email: user.email, role: user.role.toLowerCase() });
   } catch (error) {
     console.error(error.message);
     res.status(500).send('Server Error');

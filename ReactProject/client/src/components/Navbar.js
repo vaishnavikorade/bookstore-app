@@ -5,8 +5,10 @@ import { useCart } from '../context/CartContext'; // Import cart context
 import './Navbar.css';
 
 function Navbar() {
-  const { user, logout, isAdmin } = useAuth(); // Get user, logout, isAdmin from AuthContext
+  const { user, logout } = useAuth(); // Get user and logout from AuthContext
   const { getTotalItems } = useCart(); // Get cart items count
+
+  console.log("Navbar user:", user);
 
   return (
     <nav className="navbar">
@@ -15,9 +17,10 @@ function Navbar() {
       </div>
       <ul className="navbar-links">
         <li><Link to="/">Home</Link></li>
-        {/* {isAdmin && <li><Link to="/admin">Admin Panel</Link></li>} Show only if admin */}
-        <li><Link to="/cart">Cart ({getTotalItems()})</Link></li> {/* Display item count */}
-
+        {user && user.role === "admin" && (
+          <li><Link to="/admin/panel">Admin Panel</Link></li>
+        )}
+        <li><Link to="/cart">Cart ({getTotalItems()})</Link></li>
         {user ? (
           <>
             <li>Hello, {user.username}</li>

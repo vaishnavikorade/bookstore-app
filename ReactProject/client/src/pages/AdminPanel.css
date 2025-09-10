@@ -1,0 +1,115 @@
+.admin-panel-container {
+  padding: 32px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+
+.admin-panel-container h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.admin-panel-container h2 {
+  margin-top: 40px;
+  color: #34495e;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #e1e4e8;
+  padding-bottom: 4px;
+}
+
+.admin-panel-container p {
+  color: #555;
+}
+
+.admin-section {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.07);
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.admin-panel-container form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.admin-panel-container input[type="text"],
+.admin-panel-container input[type="number"] {
+  padding: 7px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #f9fafb;
+  transition: border 0.2s;
+}
+
+.admin-panel-container input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.admin-panel-container button {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.admin-panel-container button:hover {
+  background: #217dbb;
+}
+
+.admin-panel-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(44, 62, 80, 0.05);
+}
+
+.admin-panel-container th,
+.admin-panel-container td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e1e4e8;
+}
+
+.admin-panel-container th {
+  background: #f3f6fa;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.admin-panel-container tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-panel-container img {
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(44, 62, 80, 0.08);
+}
+
+.logout-button {
+  background: #e74c3c;
+  color: #fff;
+  margin-left: 10px;
+  padding: 7px 14px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.logout-button:hover {
+  background: #c0392b;
+}

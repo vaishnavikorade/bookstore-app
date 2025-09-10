@@ -40,7 +40,7 @@ function LoginPage() {
       if (role === "admin") {
         setMessage('Admin login successful! Redirecting to Admin Dashboard...');
         setMessageType('success');
-        setTimeout(() => navigate('/admin/panel'), 1000);
+        setTimeout(() => navigate('/'), 1000);
       } else {
         setMessage('User login successful! Redirecting to Home...');
         setMessageType('success');
