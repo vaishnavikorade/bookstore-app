@@ -1,0 +1,67 @@
+.form-page {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 600px;
+  margin: 30px auto;
+}
+
+.form-page h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.book-form .form-group {
+  margin-bottom: 15px;
+}
+
+.book-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #555;
+}
+
+.book-form input[type="text"],
+.book-form input[type="number"],
+.book-form input[type="url"],
+.book-form input[type="email"],
+.book-form input[type="password"] { 
+  width: 100%; /* Account for padding */
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.book-form .submit-button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-form .submit-button:hover {
+  background-color: #218838;
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+  color: green; /* For success */
+}
+
+.form-message.error {
+  color: red; /* For errors */
+}
